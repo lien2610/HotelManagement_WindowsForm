@@ -1,0 +1,78 @@
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.csproj.AssemblyReference.cache
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\HoaDon.F_Manage.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\HoaDon.HoaDon.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.Properties.Resources.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.csproj.GenerateResource.cache
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.csproj.CoreCompileInputs.cache
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.exe
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.pdb
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.FormRPT.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.csproj.Up2Date
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\BTLQLKS.exe.config
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\BTLQLKS.exe
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\BTLQLKS.pdb
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportSource.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.Shared.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.Windows.Forms.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\stdole.dll
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTLQLKS.FormDSHD.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTL_HSK.FormInDSNV.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\WindowsFormsApp_QLKhachHang.KhachHang.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\WindowsFormsApp_QLKhachHang.Form_InBaoCao.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BTL_HSK.NhanVien.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BaiTapLonHSK.Phong.resources
+C:\Users\Home\Downloads\c#\btl\BTLQLKS\BTLQLKS\obj\Debug\BaiTapLonHSK.FormBaoCaoPhong.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.csproj.AssemblyReference.cache
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BaiTapLonHSK.Phong.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BaiTapLonHSK.FormBaoCaoPhong.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\WindowsFormsApp_QLKhachHang.KhachHang.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\WindowsFormsApp_QLKhachHang.Form_InBaoCao.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTL_HSK.NhanVien.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTL_HSK.FormInDSNV.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\HoaDon.HoaDon.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.Properties.Resources.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.csproj.GenerateResource.cache
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.csproj.CoreCompileInputs.cache
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.csproj.CopyComplete
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\BTLQLKS.exe.config
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.exe
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.pdb
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\BTLQLKS.exe
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\BTLQLKS.pdb
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportSource.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.Shared.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.Windows.Forms.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\stdole.dll
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.InDSHD.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.Form1.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.Form_DangNhap.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\HoaDon.Admin_Manage.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\HoaDon.User_Manage.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.FormTaiKhoan.resources
+C:\Users\Kim Lien\source\repos\BTL_HSK\BTLQLKS\obj\Debug\BTLQLKS.Form_Thi.resources
